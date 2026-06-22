@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Faculty, Staff &amp; Board | The Deanery School of Music</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the faculty, staff, and board of directors of The Deanery School of Music in Davenport, Iowa.">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <?php include('includes/nav.html'); ?>
+        </header>
+
+        <main>
+
+            <div class="directory">
+                <h1>Faculty, Staff &amp; Board</h1>
+                <span class="gold-rule"></span>
+                <p class="directory-intro">
+                    The people of The Deanery School of Music — working performers,
+                    dedicated educators, and the leadership and volunteers who keep our home
+                    for music instruction thriving.
+                </p>
+            </div>
+
+            <!-- ===================== FACULTY ===================== -->
+            <div id="faculty" class="section-header"><h2>Faculty</h2></div>
+
+            <!-- Piano & Guitar -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Piano &amp; Guitar</h3>
+                    <span class="rule"></span><span class="count">One Instructor</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/jack-schieferdecker.png" alt="Jack Schieferdecker"></div>
+                    <div>
+                        <div class="person-name">Jack Schieferdecker</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Jack Schieferdecker's passion for music began with guitar, choir,
+                                and band at a very young age. As a teacher, he especially enjoys
+                                seeing eager students of all ages get caught up in the same
+                                excitement he felt toward music as a child. He holds a B.A. in
+                                Music from St. Ambrose University, where he studied with Marian
+                                Lee.
+                            </p>
+                            <p class="person-philosophy">
+                                I enjoy seeing my students discover connections between their own
+                                playing and the music. My teaching philosophy is tailored to the
+                                individual's taste, age, and experience level, and includes
+                                emphasis on listening, score study, and creative thinking.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Violin & Viola -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Violin &amp; Viola</h3>
+                    <span class="rule"></span><span class="count">Two Instructors</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/ben-lorentzen.png" alt="Ben Lorentzen"></div>
+                    <div>
+                        <div class="person-name">Ben Lorentzen</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Ben Lorentzen is an experienced freelance musician, private
+                                instructor, and orchestra director in the North Scott School
+                                District. Ben has played viola in the Quad-City Symphony Orchestra
+                                since 2007, and is a member of the rock group Jason Carl and The
+                                Whole Damn Band; he freelances regularly throughout Iowa,
+                                Illinois, and Wisconsin. He studied with Deborah Dakin at
+                                Augustana College and Sally Chisholm at the University of
+                                Wisconsin, where he earned a Master of Music in Viola Performance.
+                                A short work-study job during graduate school as a reading tutor
+                                in the Madison Public Schools inspired him to focus on education.
+                            </p>
+                            <p class="person-philosophy">
+                                My teaching focuses on reading proficiency, practice strategies,
+                                practical/progressive technique, and creativity. I use classical
+                                music training as a basis of preparation and a bridge to the
+                                varied musical opportunities now available to string players.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/jennifer-pickering.png" alt="Jennifer Pickering"></div>
+                    <div>
+                        <div class="person-name">Jennifer Pickering</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Jennifer Pickering has over 20 years' experience teaching violin
+                                and viola; she also sings, plays clarinet, and guitar. She has
+                                played with string quartets, Celtic ensembles, and rock bands, and
+                                served as principal violist for the Clinton Symphony. Jenni holds
+                                a B.A. in English and a B.M. in Viola Performance from Augustana
+                                College, and studied with Deborah Dakin.
+                            </p>
+                            <p class="person-philosophy">
+                                Music has always had a place in my life, from my earliest memories
+                                of singing with my parents while my dad accompanied on guitar. I
+                                have come to feel that music is for everyone, and I love to tailor
+                                my lessons to the student by exploring and integrating their
+                                musical interests into the lesson. It overjoys me to see students
+                                from ages 5 to 75 thrive in my studio. I focus on musical
+                                development, enjoyment, hard work, and laughter as part of a
+                                well-rounded life and educational experience.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cello -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Cello</h3>
+                    <span class="rule"></span><span class="count">Two Instructors</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/scott-sund.png" alt="Scott Sund"></div>
+                    <div>
+                        <div class="person-name">Scott Sund</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Scott Sund established his independent cello studio in Davenport
+                                in 1994. He plays in the Muscatine Symphony and the String Arts
+                                Trio, and was a longtime member of the St. Ambrose Chamber
+                                Orchestra.
+                            </p>
+                            <p class="person-philosophy">
+                                Playing the cello is a unique journey for every student. I
+                                encourage my students to develop their musical skills by focusing
+                                on technique and sound production. Creating a solid foundation
+                                takes time and patience, but it is essential if students are to
+                                become free to incorporate their own ideas and emotions in the
+                                music they are studying. I encourage students to listen carefully
+                                while practicing, and work with them to identify problem areas and
+                                solutions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/hannah-holman.png" alt="Hannah Holman"></div>
+                    <div>
+                        <div class="person-name">Hannah Holman</div>
+                        <span class="person-mode">In-person or remote</span>
+                        <div class="person-bio">
+                            <p>
+                                Hannah Holman is a world-class cellist with vast experience in
+                                solo, chamber, and orchestral settings, and as a teacher. She
+                                joined the Quad-City Symphony in 2001 and became Principal Cellist
+                                in 2008; she has also been a member of the New York City Ballet
+                                Orchestra since 2012. She is a founding member of three chamber
+                                groups — Trio 826, the Beaumont Piano Trio, and Quadrivinium — and
+                                played in the Maia Quartet from 2002–11. She has served on the
+                                faculties of the University of Iowa, Worcester College (UK),
+                                Michigan State University, and Virginia Union University. As a
+                                soloist, she has appeared with orchestras throughout the Eastern
+                                United States. She holds an M.M. in Cello Performance from New
+                                England Conservatory, where she studied with Fritz Magg, and a
+                                B.M. from Michigan State University.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flute -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Flute</h3>
+                    <span class="rule"></span><span class="count">One Instructor</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/paul-mizzi.png" alt="Paul Mizzi"></div>
+                    <div>
+                        <div class="person-name">Paul Mizzi</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                An enthusiastic and versatile flutist, Paul Mizzi's creative
+                                endeavors span teaching, performing, and scholarship. Paul is a
+                                sought-after recitalist who has performed in various ensembles
+                                nationally and internationally. As a scholar, his research
+                                examines the role of sound in player experience of stealth video
+                                games. Paul's students benefit from his depth of musical
+                                experience and are held to a high standard of excellence; his
+                                teaching has been praised for producing impressive, audible
+                                changes in students within months.
+                            </p>
+                            <p class="person-philosophy">
+                                I have found that fostering a relaxed yet focused affect, with a
+                                flexible, adaptive structure, is the best way to foster growth in
+                                my students. Those who study with me can expect the highest level
+                                of detailed, quality instruction. My students often remark that
+                                studying with me allows them to finally understand elusive
+                                concepts or skills in flute playing.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Improvisation -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Improvisation</h3>
+                    <span class="rule"></span><span class="count">One Instructor</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/edgar-crockett.png" alt="Edgar Crockett"></div>
+                    <div>
+                        <div class="person-name">Edgar Crockett</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Edgar Crockett is a composer, trumpeter, and audio engineer
+                                residing in Northwest Illinois, with over 30 years of teaching and
+                                playing in the Quad-City Metro Region. He has directed ensembles
+                                and taught at Arizona State University, the University of Iowa,
+                                Black Hawk College, Rivermont Collegiate, Augustana College, St.
+                                Ambrose University, and Christ Church College, Canterbury, Kent,
+                                UK.
+                            </p>
+                            <p>
+                                As a performer and conductor, Edgar has worked with Ray Charles,
+                                Tom Harrell, Jimmy Heath, J.J. Johnson, Danilo Perez, Wycliffe
+                                Gordon, Seamus Blake, David Sanchez, Alex Sipiagin, and many other
+                                jazz greats.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Composition & Arranging -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Composition &amp; Arranging</h3>
+                    <span class="rule"></span><span class="count">One Instructor</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/gates-thomas.png" alt="Gates Thomas"></div>
+                    <div>
+                        <div class="person-name">Gates Thomas</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Of all the musical professions, the composer's portfolio demands
+                                the broadest array of skills and styles. Private study of this
+                                subject is tailored to the student's interests, goals, and favored
+                                modes of working. Instruction in "writing" (creating) music may
+                                include coaching in any of these areas:
+                            </p>
+                            <p>
+                                Form, harmony, counterpoint, analysis, and repertoire; composing
+                                and arranging through musical scores; composing and arranging
+                                through a DAW (digital audio workstation); recording production;
+                                audio editing and mixdown; creating music for film and video; and
+                                conducting, rehearsing, leadership, and communication.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suzuki -->
+            <div class="group">
+                <div class="group-title">
+                    <h3>Suzuki</h3>
+                    <span class="rule"></span><span class="count">One Instructor</span>
+                </div>
+                <div class="person">
+                    <div class="person-photo"><img src="images/isaak-sund.png" alt="Isaak Sund"></div>
+                    <div>
+                        <div class="person-name">Isaak Sund</div>
+                        <span class="person-mode">In-person</span>
+                        <div class="person-bio">
+                            <p>
+                                Isaak Sund is a certified instructor in the Every Child Can
+                                curriculum and in Level 1 Suzuki Training; he taught at the
+                                University of Northern Iowa's Suzuki School from 2017–19. He
+                                earned a B.M. in String Pedagogy and an M.M. in Viola Performance,
+                                where he studied with Julia Bullard.
+                            </p>
+                            <p class="person-philosophy">
+                                My greatest joy is to see the spark of connection and the thrill
+                                of music in the face of a child; the great hope and passion behind
+                                my teaching is the hope of inspiring a lifelong love of music.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== STAFF / ADMINISTRATION ===================== -->
+            <div id="staff" class="section-header"><h2>Administration</h2></div>
+
+            <div class="group">
+                <div class="leader">
+                    <div class="person-photo"><img src="images/gates-thomas.png" alt="Gates Thomas"></div>
+                    <div>
+                        <div class="leader-role">Director</div>
+                        <div class="leader-name">Gates Thomas</div>
+                        <div class="person-bio">
+                            <p>
+                                Composer, arranger, and conductor Gates Thomas has worked with and
+                                written for Pat Metheny, Paula Cole, Gary Burton, Jim Hall, the
+                                Lionel Hampton Big Band, Sadao Watanabe, Barry Carl, Choral
+                                Chameleon, the Iowa Jazz Composers Orchestra, and the New American
+                                Orchestra of Chicago. He joined the faculty of Boston's Berklee
+                                College of Music in 1992 and serves as Professor of Contemporary
+                                Writing and Production.
+                            </p>
+                            <p>
+                                Gates is a 2015–16 Fellow at the George Washington National
+                                Library at Mount Vernon, Virginia, where he undertook research
+                                toward the composition of musical settings of Washington's
+                                Revolutionary War letters. What began as background work for a
+                                musical project led to a second career as a historian and lecturer
+                                on 20th-century music, the American Revolution, the city of
+                                Davenport, and the recording arts.
+                            </p>
+                            <p>
+                                A native Davenporter, Gates was based in New York City for 25
+                                years. In October 2020, with the music industry shuttered by the
+                                global pandemic, he and his partner Angel Matias returned
+                                permanently to Davenport, to be nearer to their families and to
+                                the sources and institutions supporting the study of Davenport
+                                history. Gates has served as music director at the
+                                Unitarian-Universalist Congregation of the Quad-Cities since 2022.
+                            </p>
+                            <p class="credit">Portrait: Angel Matias</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leader">
+                    <div class="person-photo"><img src="images/hannah-holman.png" alt="Hannah Holman"></div>
+                    <div>
+                        <div class="leader-role">Founder &amp; Artistic Adviser</div>
+                        <div class="leader-name">Hannah Holman</div>
+                        <div class="person-bio">
+                            <p>
+                                Hannah Holman's love of Iowa goes back at least as far as 2001–02,
+                                when she first joined the Quad-City Symphony and took a teaching
+                                position at the University of Iowa. Over the years, as she gained
+                                a local following and put down roots, a vision kept recurring in
+                                her mind — the Quad-Cities needed a home for high-quality music
+                                instruction, especially in stringed instruments. As the concept
+                                formed, she casually shared it with a few friends. Late in 2018,
+                                one of them called her back and said, "that dream you told me
+                                about — I think we've found the perfect place for it, and you
+                                should come take a look."
+                            </p>
+                            <p>
+                                The place, of course, was the former dean's residence of Trinity
+                                Cathedral. The building had been vacant for well over a decade and
+                                was being considered for demolition. Holman, however, immediately
+                                saw the potential to save the building and further her dream of a
+                                dedicated program of string instruction. She formed the
+                                organization, assembled a board of directors, secured funding, and
+                                guided the infant organization through the building renovation and
+                                startup process. The Deanery School of Music is a tribute to her
+                                determination and audacity.
+                            </p>
+                            <div class="archive-callout">
+                                <span class="label">From the Archive — December 2020</span>
+                                <p>
+                                    Having just signed the lease and accepted the keys to the former
+                                    dean's residence of Davenport's historic Trinity Cathedral,
+                                    Hannah Holman crosses its threshold for the first time. An
+                                    extensive renovation followed; The Deanery School of Music
+                                    opened its doors in January 2022.
+                                </p>
+                                <p class="credit">Photo: Sue Paul</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== BOARD ===================== -->
+            <div id="board" class="section-header"><h2>Board of Directors</h2></div>
+
+            <div class="board">
+                <div class="board-officers">
+                    <div class="officer-card">
+                        <div class="officer-role">President</div>
+                        <div class="officer-name">Rishi Wagle</div>
+                    </div>
+                    <div class="officer-card">
+                        <div class="officer-role">Vice President</div>
+                        <div class="officer-name">Hannah Holman</div>
+                    </div>
+                    <div class="officer-card">
+                        <div class="officer-role">Treasurer</div>
+                        <div class="officer-name">Anne O'Neill</div>
+                    </div>
+                    <div class="officer-card">
+                        <div class="officer-role">Secretary</div>
+                        <div class="officer-name">Jenny Juehring</div>
+                    </div>
+                </div>
+
+                <div class="group-title">
+                    <h3>Directors</h3>
+                    <span class="rule"></span>
+                </div>
+                <ul class="board-directors">
+                    <li>Kay Hall</li>
+                    <li>Paula Hartmann</li>
+                    <li>Matt Manweiler</li>
+                    <li>Ron May</li>
+                    <li>Leslie O'Ryan</li>
+                </ul>
+
+                <div class="board-honors">
+                    <div class="honor">
+                        <div class="honor-role">Director Emeritus</div>
+                        <div class="honor-name">Joseph L. Lohmuller</div>
+                    </div>
+                    <div class="honor">
+                        <div class="honor-role">Honorary</div>
+                        <div class="honor-name">Susan Paul <small>(1951–2025)</small></div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="footer">
+            <?php include('includes/footer.html'); ?>
+        </footer>
+
+    </div><!-- end container -->
+</body>
+</html>

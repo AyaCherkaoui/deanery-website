@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Home | The Deanery School of Music</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Deanery School of Music is a 501(c)(3) non-profit organization providing inclusive music instruction, performance, and collaboration in the Quad Cities area.">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <?php include('includes/nav.html'); ?>
+        </header>
+
+        <main>
+
+            <!-- ============================
+                 HERO / BANNER
+                 ============================ -->
+            <section class="hero" aria-label="Hero banner">
+                <!-- Replace src with actual photo of musicians -->
+                <img
+                    class="hero-image"
+                    src="img/newHero.png"
+                    alt="Musicians performing at The Deanery School of Music"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.background='linear-gradient(135deg, #1e2d5a 0%, #2a4080 50%, #1a254e 100%)';"
+                >
+                <div class="hero-content">
+                    <h2>Our Mission</h2>
+                    <p>
+                        The Deanery School of Music builds connections between students, 
+                        teachers, performers, and the Quad-City community, through accessible 
+                        and transformative education, culturally enriching events, and performance 
+                        opportunities that cultivate musical excellence.
+                    </p>
+                </div>
+            </section>
+
+            <!-- ============================
+                 UPCOMING EVENTS
+                 ============================ -->
+            <section aria-label="Upcoming Events">
+                <div class="section-header">
+                    <h2> Upcoming Events at the Deanery</h2>
+                </div>
+
+                <div class="upcoming-events">
+                    <p class="event-date">Saturday, June 14 &mdash; 7:00 PM</p>
+                    <h2 class="event-name">Summer Concert Series</h2>
+                    <p class="event-detail">
+                        An Evening of Chamber Music<br>
+                        The Deanery Ensemble
+                    </p>
+                </div>
+            </section>
+
+            <!-- ============================
+                 PROGRAMS
+                 ============================ -->
+            <section class="programs-section" aria-label="Programs">
+                <div class="section-header">
+                    <h2>Programs</h2>
+                </div>
+
+                <div class="programs-grid">
+
+                    <div class="program-card">
+                        <img
+                            src="img/chamber-music.jpg"
+                            alt="Chamber music ensemble performing at The Deanery"
+                            onerror="this.outerHTML='<div class=\'program-card-img-placeholder\'>Chamber Music Photo</div>'"
+                        >
+                        <div class="program-card-body">
+                            <h3>Chamber Music</h3>
+                            <p>
+                                Small chamber groups of 3&ndash;5 people that teach musicians how to be
+                                musical leaders as well as musical collaborators. We are currently the
+                                only organization in the Quad Cities offering chamber music opportunities
+                                during the school year.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="program-card">
+                        <img
+                            src="img/private-lessons.jpg"
+                            alt="Private lesson between student and teacher at The Deanery"
+                            onerror="this.outerHTML='<div class=\'program-card-img-placeholder\'>Private Lessons Photo</div>'"
+                        >
+                        <div class="program-card-body">
+                            <h3>Private Lessons</h3>
+                            <p>
+                                One on one lessons between a student and teacher, giving the student
+                                the individualized care needed to succeed in their instrument.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="program-card">
+                        <img
+                            src="img/group-classes.jpg"
+                            alt="Group music class at The Deanery"
+                            onerror="this.outerHTML='<div class=\'program-card-img-placeholder\'>Group Classes Photo</div>'"
+                        >
+                        <div class="program-card-body">
+                            <h3>Group Classes</h3>
+                            <p>
+                                Classes in music theory, composition, songwriting, music production,
+                                Alexander technique, audition technique, and even baroque dance!
+                                These are subjects which students normally do not have the opportunity
+                                to study until their collegiate years.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div style="text-align: center; margin-top: 28px;">
+                    <a href="Support.php#register" class="btn btn-primary">Register</a>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <?php include('includes/footer.html'); ?>
+        </footer>
+
+    </div><!-- end container -->
+</body>
+</html>
